@@ -14,7 +14,7 @@ Run structured, data-grounded content reviews and topic planning across five maj
 
 - Official website: [https://songguo.lzkz.top](https://songguo.lzkz.top)
 - MCP & AI integration guide: [https://songguo.lzkz.top/agents](https://songguo.lzkz.top/agents)
-- Peer WeChat Official Account tracking: [https://songguo.lzkz.top/wechat-peers](https://songguo.lzkz.top/wechat-peers)
+- Multi-platform analytics overview: [https://songguo.lzkz.top/data](https://songguo.lzkz.top/data)
 - Obsidian plugin: [https://songguo.lzkz.top/obsidian](https://songguo.lzkz.top/obsidian)
 
 ## Connecting Songguo MCP
